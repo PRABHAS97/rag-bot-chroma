@@ -1,0 +1,12 @@
+gradio
+chromadb
+langchain
+langchain-community
+sentence-transformers
+langchain-groq
+langchain-google-genai
+pypdf
+python-dotenv
+torch==2.12.0
+torchvision==0.27.0
+streamlit
